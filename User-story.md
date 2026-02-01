@@ -1,3 +1,5 @@
+перенести сюда https://github.com/apimba-dev/prototype/issues/5
+
 ## Основные сценарии
 
 ### Внутри команды
